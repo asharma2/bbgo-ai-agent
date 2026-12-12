@@ -5,6 +5,7 @@
 .agents
 .DS_Store
 **/.DS_Store
+**/.mvn
 **/target
 **/out
 **/*.iml

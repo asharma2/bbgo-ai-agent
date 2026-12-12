@@ -8,10 +8,11 @@ out/
 *.nar
 hs_err_pid*
 replay_pid*
-.mvn/wrapper/maven-wrapper.jar.sha256
 
-# Keep the Maven Wrapper JAR when it is added
-!**/wrapper/maven-wrapper.jar
+# Maven local/wrapper configuration
+.mvn/
+**/.mvn/
+**/.mvn/**
 
 # Test and coverage output
 surefire-reports/
