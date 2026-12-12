@@ -1,0 +1,72 @@
+# Maven / Java
+target/
+out/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+.mvn/wrapper/maven-wrapper.jar.sha256
+
+# Keep the Maven Wrapper JAR when it is added
+!**/wrapper/maven-wrapper.jar
+
+# Test and coverage output
+surefire-reports/
+failsafe-reports/
+*.exec
+.jacoco/
+jacoco.exec
+coverage/
+
+# Performance artifacts
+benchmark-results/
+*.jfr
+*.hprof
+*.log
+logs/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.factorypath
+.vscode/
+.nb-gradle/
+.nbproject/
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+secrets/
+credentials.json
+
+# Docker / local runtime
+.docker/
+docker-compose.override.yml
+
+# Temporary files
+*.tmp
+*.swp
+*~
+.cache/
+tmp/
+temp/

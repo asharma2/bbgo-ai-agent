@@ -1,0 +1,34 @@
+# Normalize text files and keep source diffs stable across platforms.
+* text=auto eol=lf
+
+# Source and documentation
+*.java text eol=lf
+*.xml text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.properties text eol=lf
+*.json text eol=lf
+*.sql text eol=lf
+*.sh text eol=lf
+*.gitignore text eol=lf
+*.gitattributes text eol=lf
+*.dockerignore text eol=lf
+
+# Maven Wrapper scripts
+mvnw text eol=lf
+mvnw.cmd text eol=crlf
+
+# Binary artifacts
+*.jar binary
+*.war binary
+*.class binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.gz binary
